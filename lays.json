@@ -1,0 +1,184 @@
+{
+    "6009710720622": {
+        "barcode": "6009710720622",
+        "name": "Lay's Salted Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-salted-potato-chips-120g/p/000000000000820767_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710720653": {
+        "barcode": "6009710720653",
+        "name": "Lay's Sweet & Smoky American Bbq Flavoured Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-sweet-smoky-american-bbq-flavoured-potato-chips-120g/p/000000000000820768_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710720615": {
+        "barcode": "6009710720615",
+        "name": "Lay's Caribbean Onion & Balsamic Vinegar Flavoured Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-caribbean-onion-balsamic-vinegar-flavoured-potato-chips-120g/p/000000000000820766_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710720608": {
+        "barcode": "6009710720608",
+        "name": "Lay's Thai Sweet Chilli Flavoured Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-thai-sweet-chilli-flavoured-potato-chips-120g/p/000000000000820771_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710720585": {
+        "barcode": "6009710720585",
+        "name": "Lay's Spring Onion & Cheese Flavoured Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-spring-onion-cheese-flavoured-potato-chips-120g/p/000000000000820770_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710723920": {
+        "barcode": "6009710723920",
+        "name": "Lay's Limited Edition Italian Truffle & Garlic Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-limited-edition-italian-truffle-garlic-potato-chips-120g/p/000000000000969290_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009710723944": {
+        "barcode": "6009710723944",
+        "name": "Lay's Limited Edition Chinese 5 Spice Potato Chips 120g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-limited-edition-chinese-5-spice-potato-chips-120g/p/000000000000969312_EA"
+        },
+        "price": {
+            "picknpay": "24.99",
+            "checkers": "24.99",
+            "woolworths": "23.99",
+            "makro": "20.45"
+        }
+    },
+    "6009510804782": {
+        "barcode": "6009510804782",
+        "name": "Lay's Chips Salted 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-chips-salted-36g/p/000000000000537172_EA"
+        },
+        "price": {
+            "picknpay": "10.49",
+            "checkers": "9.99",
+            "woolworths": "9.99",
+            "makro": "unavailble"
+        }
+    },
+    "6009510809008": {
+        "barcode": "6009510809008",
+        "name": "Lay's Chips Sweet & Smoky American Bbq 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-chips-sweet-smoky-american-bbq-36g/p/000000000000805653_EA"
+        },
+        "price": {
+            "picknpay": "10.49",
+            "checkers": "9.99",
+            "woolworths": "9.99",
+            "makro": "unavailble"
+        }
+    },
+    "6009510804560": {
+        "barcode": "6009510804560",
+        "name": "Lay's Caribbean Onion & Balsamic Vinegar Flavoured Potato Chips 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-caribbean-onion-balsamic-vinegar-flavoured-potato-chips-36g/p/000000000000468392_EA"
+        },
+        "price": {
+            "picknpay": "10.49",
+            "checkers": "9.99",
+            "woolworths": "9.99",
+            "makro": "unavailble"
+        }
+    },
+    "ltsc36g": {
+        "barcode": "ltsc36g",
+        "name": "Lay's Thai Sweet Chilli Flavoured Potato Chips 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-thai-sweet-chilli-flavoured-potato-chips-36g/p/000000000000820771_EA"
+        },
+        "price": {
+            "picknpay": "unavailable",
+            "checkers": "unavailable",
+            "woolworths": "unavailable",
+            "makro": "unavailable"
+        }
+    },
+    "6009510804591": {
+        "barcode": "6009510804591",
+        "name": "Lay's Chips Spring Onion & Cheese 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-chips-spring-onion-cheese-36g/p/000000000000468389_EA"
+        },
+        "price": {
+            "picknpay": "10.49",
+            "checkers": "9.99",
+            "woolworths": "9.99",
+            "makro": "unavailble"
+        }
+    },
+    "6009710723913": {
+        "barcode": "6009710723913",
+        "name": "Lay's Limited Edition Italian Truffle & Garlic Potato Chips 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-limited-edition-italian-truffle-garlic-potato-chips-36g/p/000000000000969290_EA"
+        },
+        "price": {
+            "picknpay": "unavailable",
+            "checkers": "unavailable",
+            "woolworths": "unavailable",
+            "makro": "6.95"
+        }
+    },
+    "6009710723937": {
+        "barcode": "6009710723937",
+        "name": "Lay's Limited Edition Chinese 5 Spice Potato Chips 36g",
+        "url": {
+            "picknpay": "https://www.pnp.co.za/lay-s-limited-edition-chinese-5-spice-potato-chips-36g/p/000000000000969291_EA"
+        },
+        "price": {
+            "picknpay": "10.49",
+            "checkers": "unavailable",
+            "woolworths": "unavailable",
+            "makro": "6.95"
+        }
+    }
+}

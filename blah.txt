@@ -1,0 +1,2250 @@
+
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W93ZJHB&gtm_auth=hna8nbfCz6yCX6RXVmCTzg&gtm_preview=env-2&gtm_cookies_win=x"height="0" width="0" style="display:none;visibility:hidden"></iframe>
+ Skip to Main Content  Skip to Footer You're shopping:GrocerySwitch to:HomeClothingDelivery to: Add address Slots available from: As early as today Sign In / Register   0 MenuShop AislesShop AislesView All >BabyFood CupboardCoffee, Tea & Hot DrinksBakeryMilk, Dairy & EggsFresh Fruit & VegetablesFresh Meat, Poultry & SeafoodDeli & PartyReady Meals & DessertsFrozen FoodChocolates, Chips & SnacksBeveragesLiquor StoreElectronics & OfficeStationeryHome, Appliances & OutdoorToys & GamesHousehold & CleaningHealth & WellnessPersonal Care & HygieneNewspapers & MagazinesPet CareE-CigarettesBabyView All > Baby Toys Mom Care Baby Health & Safety Baby Nursery Baby Toiletries Baby Nappies & Changing Baby Feeding Accessories Baby Food & Drink Baby FormulaFood CupboardView All > Biscuits & Crackers Breakfast Cereals & Bars Canned Foods & Packets Oil & Vinegar Coffee, Tea & Hot Drinks Long Life Milk Soft Drinks & Juice Kids' Drinks Jam, Honey & Spreads Sugar, Flour & Baking Desserts Cooking Sauces & Meal Kits Condiments, Sauces & Dressing Spices & Seasonings Rice, Pasta & Maize Beans & LegumesCoffee, Tea & Hot DrinksView All > Coffee Tea Coffee Creamer Hot Chocolate & MaltBakeryView All > Bread & Rolls Wraps & Pitas Cakes & Treats Muffins, Scones & Croissants Crumbs & CoatingsMilk, Dairy & EggsView All > Fresh Milk & Cream Long Life UHT Milk Dairy Drinks Eggs Cheese Yoghurt Butter & Margarine Dairy AlternativesFresh Fruit & VegetablesView All > Fresh Vegetables Fresh Fruit Fresh Salad & HerbsFresh Meat, Poultry & SeafoodView All > Fresh Fish & Shellfish Fresh Meat Fresh Poultry Marinated BraaiDeli & PartyView All > Antipasto Deli Meats & Sausages Party Snacks Dips & Pates Deli FishReady Meals & DessertsView All > Desserts Fresh Pasta, Pesto & Sauces Pies & Quiches Food To Go Ready Meals Soups Plant Based Fresh Pizzas Meal SidesFrozen FoodView All > Frozen Fish & Seafood Frozen Pies & Pastries Frozen Meat Frozen Ready Meals Frozen Chips, Potatoes & Sides Frozen Chicken Frozen Plant Based Frozen Desserts, Ice Cream & Ice Frozen Pizzas Frozen Vegetables Frozen FruitChocolates, Chips & SnacksView All > Biltong & Droewors Chips & Dip Chocolates & Sweets Popcorn, Pretzels & Crackers Cereal, Protein & Energy Bars Dried Fruit, Nuts & Seeds Biscuits & Crackers Healthy Snacks Lunch Box Snacks Savoury SnacksBeveragesView All > Sports & Energy Drinks Long Life Milk Water Kids' Drinks Iced Coffee & Tea Juices Tonic & Mixers Soft DrinksLiquor StoreView All > Tonics, Mixers & Ice Wine & Bubbly Beer, Cider & Coolers Spirits Non-Alcoholic Drinks Bar Accessories Bulk Liquor ShopElectronics & OfficeView All > Office Equipment Computers & Electronics Audio & MediaStationeryView All > Writing Books & Covers Pens, Pencils & Cases Maths,Sets & Rulers Arts & Crafts Calculators Filing Paper & Envelopes Adhesives & Correction School Bags DictionariesHome, Appliances & OutdoorView All > Homeware Appliances DIY Camping & Sport Pool Braai Garden & Patio Automotive Parties & Occasions Luggage & Travel Furniture & DecorToys & GamesView All > Games Toys LegoHousehold & CleaningView All > Insecticides Bathroom Kitchen Cleaning Laundry & Clothing Shopping Bags Eco FriendlyHealth & WellnessView All > Coughs, Colds & Flu Allergies & Nasal Sprays Pain Relief Ointments & Rubs First Aid Digestive Health Vitamins & Supplements Nutritional Supplements Natural Medicinal General Health Lip Treatment Eye Care Skincare Slimming Adult Incontinence Product Nicotine ReplacementPersonal Care & HygieneView All > Bath, Shower & Soap Oral Care Men's Toiletries Women's Toiletries Body & Facial Care Personal Grooming Hair Care & Colourants Sexual Health & Condoms Suncare & Tanning Beauty & Accessories Tissues & Toilet Paper Personal Care Accessories Foot CareNewspapers & MagazinesView All > Magazines NewspapersPet CareView All > Bird & Fowl Dogs Fish Accessories Cats Treats Frozen Pet Food Pet HealthE-CigarettesView All > Devices LiquidsSpecialsSpecialsView All >CataloguesCataloguesView All >Smart ShopperSmart ShopperView All > Personal DiscountsClubs Smart Shopper Partners Pick n Pay Partners Register CardClubsView All > Pet Club Baby Club Wine Club Coffee Club Live Well ClubOccasionsOccasionsView All > Brands storesProudly Pick n Pay  No name Day range Appliances & more Health Shop Kids corner Let's  Cook Live Well Living sugar-free Liquor Store Loadshedding Office Stock Up Plant Based Roastery World of vegan Smart ShopperProudly Pick n Pay View All > Fresh & frozen Pantry basics Household & pets Personal care, health & baby Liquor Diy & outdoor Stationery Beverages Snack cupboardProudly Pick n PayProudly Pick n PayView All >Pick n Pay asap!Pick n Pay asap!View All asap! Shop and StreamCompetitionsCompetitionsView All >Money & MobileMoney & MobileView All >RecipesRecipes Meal inspiration Supper sorted Wine club recipes
+
+/* Fulfilment Headings Start */
+
+.fulfilment-option__info-title .fulfilment-options-heading {
+color:#2B2B2B;
+}
+
+/* Fulfilment Heading End */
+
+.store-account-button div {
+  margin: 10px;
+}
+
+.Center_button button[primary] {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px
+}
+
+/* Smart Shopper Clubs */
+.ss-clubs-products img {
+  padding: 10px
+}
+
+.ss-clubs-products .carousel-titles__title {
+  font-style: italic !important;
+  text-align: left !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-family: Open Sans !important;
+  color: #575757 !important;
+  margin: 0 0 20px !important;
+}
+
+.ss-clubs-products .carousel swiper .swiper-slide {
+  background-color: transparent;
+  border: 0px;
+  box-shadow: none;
+}
+
+.carousel .slider-wrapper pnp-banner cx-media img {
+  background-color: #fff
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0
+}
+
+.baby-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #457A9E;
+  display: inline-block
+}
+
+.coffee-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #80471A;
+  display: inline-block
+}
+
+.coffee-price {
+  color: #80471A !important
+}
+
+.wine-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #71143B;
+  display: inline-block
+}
+
+.wine-price {
+  color: #71143B !important
+}
+
+.pet-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #F59A00;
+  display: inline-block
+}
+
+.pet-price {
+  color: #F59A00 !important
+}
+
+.ss-price {
+  color: #457A9E;
+  font-size: 48px;
+  font-weight: 600 !important;
+  text-align: center;
+  font-family: Barlow;
+  margin: 0
+}
+
+.ss-club-description {
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0
+}
+
+/* Smart Shopper Clubs */
+.white_box_grey_border {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: auto;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.white_box_grey_border h2, .white_box_grey_border p {
+  text-align: left;
+  margin-right: 0px
+}
+
+.articles_share {
+  margin-top: -50px;
+  float: right;
+}
+
+ul.social {
+  padding-left: 0px;
+}
+
+ul.social li {
+  display: inline-block;
+  margin-bottom: 0px;
+}
+
+ul.social li.icon-facebook, ul.social li.icon-twitter {
+  margin-right: 20px;
+  color: #3875B3;
+}
+
+.articles_share ul.social a {
+  color: #2B2B2B;
+  text-decoration: none;
+  font-weight: normal;
+  font-size: 15px;
+  padding-left: 4px;
+  font-family: Barlow;
+}
+
+@media (max-width: 951px) {
+  ul.social {
+    margin-top: 0px;
+  }
+
+  .articles_share {
+    margin-top: 0px;
+  }
+}
+
+/*cx-page-layout.ContentPage2Template .ContentSlotBMaxWidth pnp-banner {
+  margin: 0;
+}*/
+
+/* -- Typography -- */
+h1, h2, h3, h4 {
+  color: #003359;
+}
+
+h3 {
+  font-size: 18px !important;
+}
+
+h4 {
+  font-size: 18px !important;
+  line-height: 24px;
+}
+
+.content-list-col .col-sm-3 {
+  margin-bottom: 15px
+}
+
+.links-row {
+  margin-top: 20px
+}
+
+.links-row button {
+  display: inline-block;
+  margin: 0 5px
+}
+
+@media (max-width: 580px) {
+  .store-account-button div {
+    width: 100%;
+    margin: 0 15px;
+  }
+
+  h3 {
+    font-size: 17px !important;
+  }
+
+  h4 {
+    font-size: 16px !important;
+    line-height: 21px;
+  }
+
+  .banner_left cx-media img, .banner_right cx-media img, .banner_list_left cx-media img, .banner_list_2col cx-media img {
+    margin-bottom: 10px
+  }
+}
+
+/* -- Banners -- */
+.banner_left, .banner_right, .banner_list_left, .banner_list_2col {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.banner_left button, .banner_right button, .banner_list_left button, .banner_list_2col button {
+  display: inline-block;
+}
+
+.white_box_grey_border button {
+  display: block
+}
+
+.banner_left .desktop_media, .banner_right .desktop_media, .banner_list_2col .desktop_media {
+  flex-grow: 2;
+  overflow: hidden;
+}
+
+.banner_right .desktop_media {
+  order: 2;
+}
+
+.banner_list_left .desktop_media {
+  flex-grow: 0;
+  overflow: hidden;
+  max-width: 25% !important;
+}
+
+.banner_list_2col .desktop_media {
+  flex-grow: 0;
+  overflow: hidden;
+  max-width: 25% !important;
+}
+
+.banner_list_2col .content {
+  text-align: left !important;
+  max-width: 75% !important;
+}
+
+.banner_left cx-media img, .banner_right cx-media img, .banner_list_left cx-media img, .banner_list_2col cx-media img {
+  border-radius: 4px !important;
+}
+
+.white_box_grey_border cx-media img {
+  border-radius: 0px !important;
+}
+
+.banner_left .content, .banner_right .content, .banner_list_left .content {
+  padding: 0 24px !important;
+  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 0px;
+  flex-grow: 1;
+  max-width: 45%;
+  min-width: 45%;
+}
+
+.banner_list_2col .content {
+  padding: 0 24px !important;
+  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  margin-bottom: 0px;
+  margin-top: 10px;
+  flex-grow: 1;
+  max-width: 45%;
+  min-width: 45%;
+}
+
+.banner_list_left .content {
+  text-align: left !important;
+  max-width: 75% !important;
+}
+
+.banner_list_left .options-list {
+  display: flex;
+}
+
+.banner_list_left .options-list .options-list-item {
+  margin-right: 16px;
+}
+
+.banner_list_left .options-list .options-list-item a {
+  text-decoration: none;
+  color: #2b2b2b;
+}
+
+.banner_list_left .options-list .options-list-item a:hover {
+  color: #003359;
+}
+
+.banner_list_left .options-list .options-list-item a .category-icon {
+  filter: invert(38%) sepia(67%) saturate(548%) hue-rotate(169deg) brightness(94%) contrast(83%);
+}
+
+.banner_list_left .options-list .options-list-item a:hover .category-icon {
+  filter: invert(16%) sepia(46%) saturate(2308%) hue-rotate(181deg) brightness(91%) contrast(103%);
+}
+
+.banner_list_left .options-list .options-list-item .category-icon {
+  max-width: 40px;
+}
+
+.banner_with_content .headline {
+  margin: 16px 16px 8px 16px;
+}
+
+.banner_with_content .content {
+  margin: 16px;
+}
+
+.article-content-list .col-sm-3 {
+  margin-bottom: 20px
+}
+
+@media (max-width: 950px) {
+  .banner_left, .banner_right {
+    flex-direction: column;
+  }
+
+  .banner_right .desktop_media {
+    order: 0;
+  }
+
+  .banner_left .content, .banner_right .content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 580px) {
+  .banner_left.white_box_grey_border .content {
+    padding: 0px !important;
+    text-align: center !important
+  }
+
+  .banner_list_left .mobile_media {
+    width: 30% !important;
+    max-width: 30%
+  }
+
+  .banner_list_2col .content {
+    width: 70% !important;
+    max-width: 70% !important;
+    min-width: 70% !important;
+  }
+
+  .banner_list_left .options-list {
+    display: block !important;
+  }
+
+  .banner_list_2col {
+    display: block;
+  }
+
+  .banner_list_2col .mobile_media {
+    display: block;
+    flex-grow: 1;
+    width: 100% !important;
+    max-width: 100%
+  }
+
+  .banner_list_2col .content {
+    padding: 0 10px !important;
+    display: block;
+    text-align: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+  }
+
+  .banner_left .desktop_media, .banner_right .desktop_media {}
+}
+
+/* -- Content Carousels  -- */
+.swiper-content {
+  height: 100%;
+}
+
+.content_carousel_left .swiper-content>pnp-banner>div.ng-star-inserted {
+  display: flex;
+}
+
+.content_carousel_left .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left !important;
+  padding: 40px !important;
+  margin-bottom: 0px;
+  flex-grow: 1;
+  max-width: 40%;
+}
+
+.content_carousel_left .content .btn {
+  display: inline-block;
+}
+
+.content_carousel_left cx-media img {
+  min-width: 100% !important;
+}
+
+.content_carousel_left h1, .content_carousel_left h2, .content_carousel_left h3 {
+  line-height: normal;
+  margin-bottom: 16px;
+}
+
+cms-banner-carousel {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 580px) {
+  .content_carousel_left .swiper-content>pnp-banner>div.ng-star-inserted {
+    display: block;
+  }
+
+  .content_carousel_left .content {
+    text-align: center !important;
+    padding: 24px !important;
+    max-width: 100%;
+  }
+}
+
+.carousel {
+  margin-bottom: 0px !important;
+}
+
+.ContentSlotAFullWidth .mt-0 .DESKTOP_1 swiper .swiper-slide {
+  border: 0px !important;
+  border-radius: 0px !important;
+}
+
+.carousel swiper .swiper-slide {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: auto;
+}
+
+.carousel swiper .swiper-slide button {
+  margin: 16px auto;
+}
+
+.swiper-container .headline {
+  margin: 16px 16px 8px 16px;
+}
+
+.swiper-container .content {
+  margin: 16px;
+}
+
+@media (max-width: 580px) {}
+
+/*  --  Spacer  --  */
+.spacer32 {
+  height: 32px;
+}
+
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+  margin-bottom: 24px;
+}
+
+/* -- Catalogues -- */
+.catalog_left cx-media img {
+  width: 225px !important;
+  float: left;
+  margin: 16px;
+}
+
+.catalog_left .content {
+  padding: 40px !important;
+  text-align: left !important;
+  background-color: #fff;
+  margin: 0 !important;
+  max-width: 67%;
+}
+
+.pdfdownload button:nth-child(5)::after {
+  content: '\A';
+  white-space: pre;
+}
+
+.catalog_left.featured {
+  text-align: left !important;
+  border: 1px solid #DFDFDF !important;
+  border-radius: 4px !important;
+  background-color: #fff;
+  margin: 0 !important;
+  /**height: 100%;**/
+  padding: 16px;
+  margin-bottom: 16px !important;
+  overflow: hidden;
+}
+
+.catalog_left h2 {
+  color: #003359;
+}
+
+.catalog_left .cat-validity-date {
+  margin-bottom: 24px;
+}
+
+.pdfdownload .btn {
+  display: inline-block;
+}
+
+.white_box_grey_border .content {
+  text-align: left;
+  margin: 16px !important;
+  padding: 40px !important;
+  max-width: 41% !important;
+  min-width: 41% !important;
+}
+
+@media (max-width: 580px) {
+  .catalog_left cx-media img {
+    float: none;
+    display: flex;
+    margin: 16px auto;
+    width: 150px !important;
+  }
+
+  .catalog_left .content {
+    padding: 16px !important;
+    max-width: 100%;
+  }
+}
+
+/*  --  Footer  --  */
+cx-page-layout.footer cx-navigation-ui {
+  justify-content: space-between !important;
+}
+
+/* -- Button Updates  -- */
+button[primary] {
+  text-transform: none;
+  color: white !important;
+}
+
+button[primary]: hover {
+  background-color: #00233d;
+  box-shadow: 0 4px 4px 0 rgb(0 0 0 / 5%) !important;
+}
+
+button[primary] a {
+  color: white !important;
+  text-decoration: none !important;
+}
+
+button[primary]:hover a {
+  text-decoration: none !important;
+  color: white !important;
+}
+
+button[secondary] {
+  text-transform: none;
+  color: #575757 !important;
+  border: 1px solid #575757 !important;
+  background-color: white !important;
+}
+
+button[secondary]:hover {
+  text-transform: none;
+  color: #2b2b2b !important;
+  border: 1px solid #2b2b2b !important;
+  box-shadow: 0 4px 4px 0 rgb(0 0 0 / 5%) !important;
+}
+
+button[secondary] a {
+  color: #575757 !important;
+  text-decoration: none !important;
+}
+
+button[secondary]:hover a {
+  text-decoration: none !important;
+  color: #2b2b2b !important;
+}
+
+cx-anonymous-consent-open-dialog {
+  display: none;
+}
+
+/* Clem Slider */
+.list-title {
+  margin: 16px 0;
+}
+
+.content-list-col a {
+  text-decoration: none;
+}
+
+.content-list-col .swiper-slide {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.content-list-col .swiper-slide button {
+  margin: 16px auto;
+}
+
+.content-list-col h3 {
+  margin: 16px;
+}
+
+.content-list-col p {
+  margin: 0 16px;
+}
+
+/* Clem Slider End */
+/* Clem Slider Empty Cart*/
+@media only screen and (max-width: 950px) and (min-width: 577px) {
+  .EmptyCartMiddleContent .row {
+    margin: 0px;
+  }
+}
+
+@media (max-width: 576px) {
+  .EmptyCartMiddleContent cms-paragraph .row {
+    justify-content: center !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-content {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-slide {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-slide div {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent .content-list-col h3 {
+    margin: 5px;
+    font-size: 14px !important;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .col-sm-3 {
+    padding-right: 1px;
+    padding-left: 1px;
+    width: 33.3%;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph img {
+    max-width: 100% !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row div {
+    max-width: none;
+  }
+}
+
+/* Clem Slider Empty End */
+/* Matt Splitbox 2UP*/
+.splitbox-2UP {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  margin: 0;
+  width: 100%;
+}
+
+.splitbox-2UP .splitbox-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  border: 1px solid #DFDFDF;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-right: 16px;
+  background-color: #fff;
+}
+
+.splitbox-2UP .splitbox-container:last-child {
+  margin-right: 0px;
+}
+
+.splitbox-2UP img {
+  max-width: 45%;
+}
+
+.splitbox-container .content {
+  margin: 16px;
+}
+
+.splitbox-container .content button {
+  margin-bottom: 0px;
+}
+
+@media (max-width: 950px) {
+  .splitbox-container .content {
+    margin: 16px;
+    text-align: center;
+  }
+
+  .splitbox-container .content button {
+    margin: 0px auto;
+  }
+
+  .splitbox-2UP .splitbox-container {
+    flex-direction: column;
+  }
+
+  .splitbox-2UP img {
+    max-width: 100%;
+  }
+}
+
+/* Matt Splitbox 2UP End*/
+/* Clem Content Listing Page 2 fixes */
+@media only screen and (max-width: 950px) and (min-width: 577px) {
+  .content-list-col .col-sm-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 15px;
+  }
+}
+
+/* Clem Content Listing Page 2 fixes END */
+/* UL fix for Michelle */
+ul[xs] {
+  margin-top: 0px;
+}
+
+ul[xs] li {
+  margin-left: 18px
+}
+
+p[xs] {
+  font-size: 13px
+}
+
+/* UL fix for Michelle End */
+.tandcs-no-bullets ul {
+  list-style-type: none
+}
+
+.tandcs-no-bullets ul li {
+  list-style-type: none
+}
+
+.tandcs-no-bullets ul li span {
+  color: #c7c6c6;
+  padding-right: 5px;
+}
+
+ul.nobullets, ul.nobullets li {
+  list-style-type: none;
+}
+
+.giftcard {
+  display: flex
+}
+
+.card-image {
+  float: left;
+  height: 100%
+}
+
+.giftcard img {
+  max-width: 250px;
+  margin-right: 20px;
+  width: auto;
+  height: auto;
+}
+
+.giftcard-block-container {
+  background-color: #ebecf0;
+  border-radius: 3px;
+  padding: 24px 16px;
+  display: inline-block;
+}
+
+.giftcard-block-container ul {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px
+}
+
+.giftcard-block-container ul li {
+  margin: 0;
+  display: inline-block;
+  width: 19.6%
+}
+
+.logos-block-container {
+  background-color: #fff;
+  border-radius: 3px;
+  padding: 24px 16px;
+  display: inline-block;
+}
+
+.logos-block-container ul {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px
+}
+
+.logos-block-container ul li {
+  margin: 0 8px;
+  display: inline-block;
+}
+
+.logos-block-container ul li img {
+  margin-bottom: 0px
+}
+
+table.pnp_mobile_rates {
+  border: 1px solid #003359;
+  margin-bottom: 20px;
+}
+
+table.pnp_mobile_rates th {
+  text-align: left;
+  padding: 4px 5px;
+  line-height: 26px;
+  vertical-align: middle;
+  text-transform: none;
+}
+
+table.pnp_mobile_rates td {
+  padding: 4px 5px;
+}
+
+/*Device Table*/
+table.table_info {
+  border: 1px solid #bcbec0;
+  margin-bottom: 20px;
+  width: 720px !important;
+  font-weight: bold
+}
+
+table.table_info th {
+  text-align: left;
+  color: #ffffff;
+  padding: 4px 5px;
+  font-size: 24px;
+  line-height: 26px;
+  vertical-align: middle;
+  text-transform: none;
+  background-color: #00365d
+}
+
+table.table_info td {
+  font-size: 18px;
+  color: #003359;
+  padding: 4px 5px;
+  font-size: 24px;
+  line-height: 26px
+}
+
+/*Dotsure Table*/
+table.table_dotsure {
+  border: 3px solid #ffc550;
+  font-size: 18px;
+  line-height: 18px;
+  color: #58595b;
+  font-family: 'Open Sans', Arial !important;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: bold;
+  margin-bottom: 20px
+}
+
+tr.altrow {
+  background-color: #fbe0a8
+}
+
+td.leftcol {
+  text-align: left
+}
+
+td.borderright {
+  border-right: 3px solid #ffc550;
+}
+
+.table_dotsure td {
+  padding: 12px 10px;
+  height: 55px;
+  vertical-align: middle !important;
+  font-size: 18px;
+}
+
+.table_dotsure td span {
+  font-size: 12px;
+  margin-top: -10px
+}
+
+/*Spartacus Content Table*/
+table.table_content {
+  border: 1px solid #ccc;
+  font-size: 16px;
+  line-height: 18px;
+  color: #2B2B2B;
+  font-family: 'Open Sans', Arial !important;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 400;
+  margin-bottom: 20px
+}
+
+.table_content tr {
+  background-color: #fff;
+}
+
+.table_content tr.altrow {
+  background-color: #F9F9F9;
+}
+
+.table_content tr.titlerow {
+  background-color: #E8F0F4;
+  font-weight: 700;
+}
+
+.table_content td.leftcol {
+  text-align: left;
+}
+
+.table_content td.borderright {
+  border-right: 1px solid #ccc;
+}
+
+.table_content td {
+  padding: 12px 10px;
+  height: 55px;
+  vertical-align: middle !important;
+  font-size: 18px;
+}
+
+.table_content td span {
+  font-size: 12px;
+  margin-top: -10px
+}
+
+/* Option Block */
+.option-block-container {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  border-radius: 3px;
+  padding: 24px 16px;
+}
+
+.option-block-container h2, .option-block-container h3 {
+  color: #2B2B2B;
+  ;
+}
+
+.option-block-container .option-block-item {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.option-block-container .option-block-item img {
+  max-width: 125px;
+}
+
+.option-block-container .btn {
+  margin: 0 auto
+}
+
+/* Option Block End */
+.spacer {
+  height: 40px;
+}
+
+/* Specials Mobile */
+@media (max-width: 580px) {
+  .white_box_grey_border .content {
+    max-width: 100% !important;
+    text-align: center !important;
+    padding: 0px !important
+  }
+
+  .categories .category-icon {
+    width: 32px !important;
+    margin: 0px auto !important;
+  }
+
+  /*Device Table*/
+  table.table_info {
+    width: 100% !important
+  }
+
+  table.table_info th {
+    font-size: 12px;
+    line-height: 14px
+  }
+
+  table.table_info td {
+    font-size: 12px;
+    line-height: 14px
+  }
+
+  .table_content td {
+    padding: 4px 0px;
+    font-size: 9px;
+  }
+
+  .logos-block-container ul li img {
+    margin-bottom: 15px
+  }
+
+  .giftcard-block-container ul li {
+    width: 48%
+  }
+
+  /*Dotsure Table*/
+  .table_dotsure {
+    font-size: 12px !important;
+  }
+
+  table.pnp_mobile_rates th {
+    font-size: 14px;
+    line-height: 16px
+  }
+
+  table.pnp_mobile_rates {
+    font-size: 14px;
+    line-height: 16px
+  }
+
+  .giftcard {
+    display: block
+  }
+
+  .card-image {
+    float: none !important;
+    height: auto;
+    width: 100%
+  }
+
+  .giftcard img {
+    margin: 0 30% 20px 30%;
+  }
+
+  .card-content {
+    width: 100%;
+  }
+}
+
+/* Specials Mobile End */
+/* Banner Slot B Margin TOP Start */
+cx-page-layout.ContentPage2Template .ContentSlotCLeft pnp-banner {
+  margin-top: 0px !important;
+  margin-bottom: 32px !important;
+}
+
+/* Banner Slot B Margin TOP End */
+/* PLP Price fix Start */
+.ProductDetailsPageTemplate .BodyContentSlot-RightHandSide cms-product-summary .price {
+  text-align: inherit;
+}
+
+/* PLP Price fix End */
+/* Recipes fix Start */
+.recipes>.content[_ngcontent-spartacus-app-c367] {
+  text-align: left;
+}
+}
+
+Buy AgainFavouritesShopping ListSign In / RegisterBuy AgainFavouritesShopping ListMenuShop AislesShop AislesView All >BabyFood CupboardCoffee, Tea & Hot DrinksBakeryMilk, Dairy & EggsFresh Fruit & VegetablesFresh Meat, Poultry & SeafoodDeli & PartyReady Meals & DessertsFrozen FoodChocolates, Chips & SnacksBeveragesLiquor StoreElectronics & OfficeStationeryHome, Appliances & OutdoorToys & GamesHousehold & CleaningHealth & WellnessPersonal Care & HygieneNewspapers & MagazinesPet CareE-CigarettesBabyView All > Baby Toys Mom Care Baby Health & Safety Baby Nursery Baby Toiletries Baby Nappies & Changing Baby Feeding Accessories Baby Food & Drink Baby FormulaFood CupboardView All > Biscuits & Crackers Breakfast Cereals & Bars Canned Foods & Packets Oil & Vinegar Coffee, Tea & Hot Drinks Long Life Milk Soft Drinks & Juice Kids' Drinks Jam, Honey & Spreads Sugar, Flour & Baking Desserts Cooking Sauces & Meal Kits Condiments, Sauces & Dressing Spices & Seasonings Rice, Pasta & Maize Beans & LegumesCoffee, Tea & Hot DrinksView All > Coffee Tea Coffee Creamer Hot Chocolate & MaltBakeryView All > Bread & Rolls Wraps & Pitas Cakes & Treats Muffins, Scones & Croissants Crumbs & CoatingsMilk, Dairy & EggsView All > Fresh Milk & Cream Long Life UHT Milk Dairy Drinks Eggs Cheese Yoghurt Butter & Margarine Dairy AlternativesFresh Fruit & VegetablesView All > Fresh Vegetables Fresh Fruit Fresh Salad & HerbsFresh Meat, Poultry & SeafoodView All > Fresh Fish & Shellfish Fresh Meat Fresh Poultry Marinated BraaiDeli & PartyView All > Antipasto Deli Meats & Sausages Party Snacks Dips & Pates Deli FishReady Meals & DessertsView All > Desserts Fresh Pasta, Pesto & Sauces Pies & Quiches Food To Go Ready Meals Soups Plant Based Fresh Pizzas Meal SidesFrozen FoodView All > Frozen Fish & Seafood Frozen Pies & Pastries Frozen Meat Frozen Ready Meals Frozen Chips, Potatoes & Sides Frozen Chicken Frozen Plant Based Frozen Desserts, Ice Cream & Ice Frozen Pizzas Frozen Vegetables Frozen FruitChocolates, Chips & SnacksView All > Biltong & Droewors Chips & Dip Chocolates & Sweets Popcorn, Pretzels & Crackers Cereal, Protein & Energy Bars Dried Fruit, Nuts & Seeds Biscuits & Crackers Healthy Snacks Lunch Box Snacks Savoury SnacksBeveragesView All > Sports & Energy Drinks Long Life Milk Water Kids' Drinks Iced Coffee & Tea Juices Tonic & Mixers Soft DrinksLiquor StoreView All > Tonics, Mixers & Ice Wine & Bubbly Beer, Cider & Coolers Spirits Non-Alcoholic Drinks Bar Accessories Bulk Liquor ShopElectronics & OfficeView All > Office Equipment Computers & Electronics Audio & MediaStationeryView All > Writing Books & Covers Pens, Pencils & Cases Maths,Sets & Rulers Arts & Crafts Calculators Filing Paper & Envelopes Adhesives & Correction School Bags DictionariesHome, Appliances & OutdoorView All > Homeware Appliances DIY Camping & Sport Pool Braai Garden & Patio Automotive Parties & Occasions Luggage & Travel Furniture & DecorToys & GamesView All > Games Toys LegoHousehold & CleaningView All > Insecticides Bathroom Kitchen Cleaning Laundry & Clothing Shopping Bags Eco FriendlyHealth & WellnessView All > Coughs, Colds & Flu Allergies & Nasal Sprays Pain Relief Ointments & Rubs First Aid Digestive Health Vitamins & Supplements Nutritional Supplements Natural Medicinal General Health Lip Treatment Eye Care Skincare Slimming Adult Incontinence Product Nicotine ReplacementPersonal Care & HygieneView All > Bath, Shower & Soap Oral Care Men's Toiletries Women's Toiletries Body & Facial Care Personal Grooming Hair Care & Colourants Sexual Health & Condoms Suncare & Tanning Beauty & Accessories Tissues & Toilet Paper Personal Care Accessories Foot CareNewspapers & MagazinesView All > Magazines NewspapersPet CareView All > Bird & Fowl Dogs Fish Accessories Cats Treats Frozen Pet Food Pet HealthE-CigarettesView All > Devices LiquidsSpecialsSpecialsView All >CataloguesCataloguesView All >Smart ShopperSmart ShopperView All > Personal DiscountsClubs Smart Shopper Partners Pick n Pay Partners Register CardClubsView All > Pet Club Baby Club Wine Club Coffee Club Live Well ClubOccasionsOccasionsView All > Brands storesProudly Pick n Pay  No name Day range Appliances & more Health Shop Kids corner Let's  Cook Live Well Living sugar-free Liquor Store Loadshedding Office Stock Up Plant Based Roastery World of vegan Smart ShopperProudly Pick n Pay View All > Fresh & frozen Pantry basics Household & pets Personal care, health & baby Liquor Diy & outdoor Stationery Beverages Snack cupboardProudly Pick n PayProudly Pick n PayView All >Pick n Pay asap!Pick n Pay asap!View All asap! Shop and StreamCompetitionsCompetitionsView All >Money & MobileMoney & MobileView All >RecipesRecipes Meal inspiration Supper sorted Wine club recipes
+
+/* Fulfilment Headings Start */
+
+.fulfilment-option__info-title .fulfilment-options-heading {
+color:#2B2B2B;
+}
+
+/* Fulfilment Heading End */
+
+.store-account-button div {
+  margin: 10px;
+}
+
+.Center_button button[primary] {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px
+}
+
+/* Smart Shopper Clubs */
+.ss-clubs-products img {
+  padding: 10px
+}
+
+.ss-clubs-products .carousel-titles__title {
+  font-style: italic !important;
+  text-align: left !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  font-family: Open Sans !important;
+  color: #575757 !important;
+  margin: 0 0 20px !important;
+}
+
+.ss-clubs-products .carousel swiper .swiper-slide {
+  background-color: transparent;
+  border: 0px;
+  box-shadow: none;
+}
+
+.carousel .slider-wrapper pnp-banner cx-media img {
+  background-color: #fff
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0
+}
+
+.baby-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #457A9E;
+  display: inline-block
+}
+
+.coffee-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #80471A;
+  display: inline-block
+}
+
+.coffee-price {
+  color: #80471A !important
+}
+
+.wine-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #71143B;
+  display: inline-block
+}
+
+.wine-price {
+  color: #71143B !important
+}
+
+.pet-club-bar {
+  text-align: center;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin: 5px 0 0;
+  background-color: #F59A00;
+  display: inline-block
+}
+
+.pet-price {
+  color: #F59A00 !important
+}
+
+.ss-price {
+  color: #457A9E;
+  font-size: 48px;
+  font-weight: 600 !important;
+  text-align: center;
+  font-family: Barlow;
+  margin: 0
+}
+
+.ss-club-description {
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  margin: 0
+}
+
+/* Smart Shopper Clubs */
+.white_box_grey_border {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: auto;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.white_box_grey_border h2, .white_box_grey_border p {
+  text-align: left;
+  margin-right: 0px
+}
+
+.articles_share {
+  margin-top: -50px;
+  float: right;
+}
+
+ul.social {
+  padding-left: 0px;
+}
+
+ul.social li {
+  display: inline-block;
+  margin-bottom: 0px;
+}
+
+ul.social li.icon-facebook, ul.social li.icon-twitter {
+  margin-right: 20px;
+  color: #3875B3;
+}
+
+.articles_share ul.social a {
+  color: #2B2B2B;
+  text-decoration: none;
+  font-weight: normal;
+  font-size: 15px;
+  padding-left: 4px;
+  font-family: Barlow;
+}
+
+@media (max-width: 951px) {
+  ul.social {
+    margin-top: 0px;
+  }
+
+  .articles_share {
+    margin-top: 0px;
+  }
+}
+
+/*cx-page-layout.ContentPage2Template .ContentSlotBMaxWidth pnp-banner {
+  margin: 0;
+}*/
+
+/* -- Typography -- */
+h1, h2, h3, h4 {
+  color: #003359;
+}
+
+h3 {
+  font-size: 18px !important;
+}
+
+h4 {
+  font-size: 18px !important;
+  line-height: 24px;
+}
+
+.content-list-col .col-sm-3 {
+  margin-bottom: 15px
+}
+
+.links-row {
+  margin-top: 20px
+}
+
+.links-row button {
+  display: inline-block;
+  margin: 0 5px
+}
+
+@media (max-width: 580px) {
+  .store-account-button div {
+    width: 100%;
+    margin: 0 15px;
+  }
+
+  h3 {
+    font-size: 17px !important;
+  }
+
+  h4 {
+    font-size: 16px !important;
+    line-height: 21px;
+  }
+
+  .banner_left cx-media img, .banner_right cx-media img, .banner_list_left cx-media img, .banner_list_2col cx-media img {
+    margin-bottom: 10px
+  }
+}
+
+/* -- Banners -- */
+.banner_left, .banner_right, .banner_list_left, .banner_list_2col {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.banner_left button, .banner_right button, .banner_list_left button, .banner_list_2col button {
+  display: inline-block;
+}
+
+.white_box_grey_border button {
+  display: block
+}
+
+.banner_left .desktop_media, .banner_right .desktop_media, .banner_list_2col .desktop_media {
+  flex-grow: 2;
+  overflow: hidden;
+}
+
+.banner_right .desktop_media {
+  order: 2;
+}
+
+.banner_list_left .desktop_media {
+  flex-grow: 0;
+  overflow: hidden;
+  max-width: 25% !important;
+}
+
+.banner_list_2col .desktop_media {
+  flex-grow: 0;
+  overflow: hidden;
+  max-width: 25% !important;
+}
+
+.banner_list_2col .content {
+  text-align: left !important;
+  max-width: 75% !important;
+}
+
+.banner_left cx-media img, .banner_right cx-media img, .banner_list_left cx-media img, .banner_list_2col cx-media img {
+  border-radius: 4px !important;
+}
+
+.white_box_grey_border cx-media img {
+  border-radius: 0px !important;
+}
+
+.banner_left .content, .banner_right .content, .banner_list_left .content {
+  padding: 0 24px !important;
+  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 0px;
+  flex-grow: 1;
+  max-width: 45%;
+  min-width: 45%;
+}
+
+.banner_list_2col .content {
+  padding: 0 24px !important;
+  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  margin-bottom: 0px;
+  margin-top: 10px;
+  flex-grow: 1;
+  max-width: 45%;
+  min-width: 45%;
+}
+
+.banner_list_left .content {
+  text-align: left !important;
+  max-width: 75% !important;
+}
+
+.banner_list_left .options-list {
+  display: flex;
+}
+
+.banner_list_left .options-list .options-list-item {
+  margin-right: 16px;
+}
+
+.banner_list_left .options-list .options-list-item a {
+  text-decoration: none;
+  color: #2b2b2b;
+}
+
+.banner_list_left .options-list .options-list-item a:hover {
+  color: #003359;
+}
+
+.banner_list_left .options-list .options-list-item a .category-icon {
+  filter: invert(38%) sepia(67%) saturate(548%) hue-rotate(169deg) brightness(94%) contrast(83%);
+}
+
+.banner_list_left .options-list .options-list-item a:hover .category-icon {
+  filter: invert(16%) sepia(46%) saturate(2308%) hue-rotate(181deg) brightness(91%) contrast(103%);
+}
+
+.banner_list_left .options-list .options-list-item .category-icon {
+  max-width: 40px;
+}
+
+.banner_with_content .headline {
+  margin: 16px 16px 8px 16px;
+}
+
+.banner_with_content .content {
+  margin: 16px;
+}
+
+.article-content-list .col-sm-3 {
+  margin-bottom: 20px
+}
+
+@media (max-width: 950px) {
+  .banner_left, .banner_right {
+    flex-direction: column;
+  }
+
+  .banner_right .desktop_media {
+    order: 0;
+  }
+
+  .banner_left .content, .banner_right .content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 580px) {
+  .banner_left.white_box_grey_border .content {
+    padding: 0px !important;
+    text-align: center !important
+  }
+
+  .banner_list_left .mobile_media {
+    width: 30% !important;
+    max-width: 30%
+  }
+
+  .banner_list_2col .content {
+    width: 70% !important;
+    max-width: 70% !important;
+    min-width: 70% !important;
+  }
+
+  .banner_list_left .options-list {
+    display: block !important;
+  }
+
+  .banner_list_2col {
+    display: block;
+  }
+
+  .banner_list_2col .mobile_media {
+    display: block;
+    flex-grow: 1;
+    width: 100% !important;
+    max-width: 100%
+  }
+
+  .banner_list_2col .content {
+    padding: 0 10px !important;
+    display: block;
+    text-align: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+  }
+
+  .banner_left .desktop_media, .banner_right .desktop_media {}
+}
+
+/* -- Content Carousels  -- */
+.swiper-content {
+  height: 100%;
+}
+
+.content_carousel_left .swiper-content>pnp-banner>div.ng-star-inserted {
+  display: flex;
+}
+
+.content_carousel_left .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left !important;
+  padding: 40px !important;
+  margin-bottom: 0px;
+  flex-grow: 1;
+  max-width: 40%;
+}
+
+.content_carousel_left .content .btn {
+  display: inline-block;
+}
+
+.content_carousel_left cx-media img {
+  min-width: 100% !important;
+}
+
+.content_carousel_left h1, .content_carousel_left h2, .content_carousel_left h3 {
+  line-height: normal;
+  margin-bottom: 16px;
+}
+
+cms-banner-carousel {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 580px) {
+  .content_carousel_left .swiper-content>pnp-banner>div.ng-star-inserted {
+    display: block;
+  }
+
+  .content_carousel_left .content {
+    text-align: center !important;
+    padding: 24px !important;
+    max-width: 100%;
+  }
+}
+
+.carousel {
+  margin-bottom: 0px !important;
+}
+
+.ContentSlotAFullWidth .mt-0 .DESKTOP_1 swiper .swiper-slide {
+  border: 0px !important;
+  border-radius: 0px !important;
+}
+
+.carousel swiper .swiper-slide {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: auto;
+}
+
+.carousel swiper .swiper-slide button {
+  margin: 16px auto;
+}
+
+.swiper-container .headline {
+  margin: 16px 16px 8px 16px;
+}
+
+.swiper-container .content {
+  margin: 16px;
+}
+
+@media (max-width: 580px) {}
+
+/*  --  Spacer  --  */
+.spacer32 {
+  height: 32px;
+}
+
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+  margin-bottom: 24px;
+}
+
+/* -- Catalogues -- */
+.catalog_left cx-media img {
+  width: 225px !important;
+  float: left;
+  margin: 16px;
+}
+
+.catalog_left .content {
+  padding: 40px !important;
+  text-align: left !important;
+  background-color: #fff;
+  margin: 0 !important;
+  max-width: 67%;
+}
+
+.pdfdownload button:nth-child(5)::after {
+  content: '\A';
+  white-space: pre;
+}
+
+.catalog_left.featured {
+  text-align: left !important;
+  border: 1px solid #DFDFDF !important;
+  border-radius: 4px !important;
+  background-color: #fff;
+  margin: 0 !important;
+  /**height: 100%;**/
+  padding: 16px;
+  margin-bottom: 16px !important;
+  overflow: hidden;
+}
+
+.catalog_left h2 {
+  color: #003359;
+}
+
+.catalog_left .cat-validity-date {
+  margin-bottom: 24px;
+}
+
+.pdfdownload .btn {
+  display: inline-block;
+}
+
+.white_box_grey_border .content {
+  text-align: left;
+  margin: 16px !important;
+  padding: 40px !important;
+  max-width: 41% !important;
+  min-width: 41% !important;
+}
+
+@media (max-width: 580px) {
+  .catalog_left cx-media img {
+    float: none;
+    display: flex;
+    margin: 16px auto;
+    width: 150px !important;
+  }
+
+  .catalog_left .content {
+    padding: 16px !important;
+    max-width: 100%;
+  }
+}
+
+/*  --  Footer  --  */
+cx-page-layout.footer cx-navigation-ui {
+  justify-content: space-between !important;
+}
+
+/* -- Button Updates  -- */
+button[primary] {
+  text-transform: none;
+  color: white !important;
+}
+
+button[primary]: hover {
+  background-color: #00233d;
+  box-shadow: 0 4px 4px 0 rgb(0 0 0 / 5%) !important;
+}
+
+button[primary] a {
+  color: white !important;
+  text-decoration: none !important;
+}
+
+button[primary]:hover a {
+  text-decoration: none !important;
+  color: white !important;
+}
+
+button[secondary] {
+  text-transform: none;
+  color: #575757 !important;
+  border: 1px solid #575757 !important;
+  background-color: white !important;
+}
+
+button[secondary]:hover {
+  text-transform: none;
+  color: #2b2b2b !important;
+  border: 1px solid #2b2b2b !important;
+  box-shadow: 0 4px 4px 0 rgb(0 0 0 / 5%) !important;
+}
+
+button[secondary] a {
+  color: #575757 !important;
+  text-decoration: none !important;
+}
+
+button[secondary]:hover a {
+  text-decoration: none !important;
+  color: #2b2b2b !important;
+}
+
+cx-anonymous-consent-open-dialog {
+  display: none;
+}
+
+/* Clem Slider */
+.list-title {
+  margin: 16px 0;
+}
+
+.content-list-col a {
+  text-decoration: none;
+}
+
+.content-list-col .swiper-slide {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  box-shadow: 0px 0px 1px #DFDFDF;
+  margin-bottom: 3px;
+  height: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.content-list-col .swiper-slide button {
+  margin: 16px auto;
+}
+
+.content-list-col h3 {
+  margin: 16px;
+}
+
+.content-list-col p {
+  margin: 0 16px;
+}
+
+/* Clem Slider End */
+/* Clem Slider Empty Cart*/
+@media only screen and (max-width: 950px) and (min-width: 577px) {
+  .EmptyCartMiddleContent .row {
+    margin: 0px;
+  }
+}
+
+@media (max-width: 576px) {
+  .EmptyCartMiddleContent cms-paragraph .row {
+    justify-content: center !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-content {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-slide {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .swiper-slide div {
+    margin: 0px !important;
+  }
+
+  .EmptyCartMiddleContent .content-list-col h3 {
+    margin: 5px;
+    font-size: 14px !important;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row .col-sm-3 {
+    padding-right: 1px;
+    padding-left: 1px;
+    width: 33.3%;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph img {
+    max-width: 100% !important;
+  }
+
+  .EmptyCartMiddleContent cms-paragraph .row div {
+    max-width: none;
+  }
+}
+
+/* Clem Slider Empty End */
+/* Matt Splitbox 2UP*/
+.splitbox-2UP {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  margin: 0;
+  width: 100%;
+}
+
+.splitbox-2UP .splitbox-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  border: 1px solid #DFDFDF;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-right: 16px;
+  background-color: #fff;
+}
+
+.splitbox-2UP .splitbox-container:last-child {
+  margin-right: 0px;
+}
+
+.splitbox-2UP img {
+  max-width: 45%;
+}
+
+.splitbox-container .content {
+  margin: 16px;
+}
+
+.splitbox-container .content button {
+  margin-bottom: 0px;
+}
+
+@media (max-width: 950px) {
+  .splitbox-container .content {
+    margin: 16px;
+    text-align: center;
+  }
+
+  .splitbox-container .content button {
+    margin: 0px auto;
+  }
+
+  .splitbox-2UP .splitbox-container {
+    flex-direction: column;
+  }
+
+  .splitbox-2UP img {
+    max-width: 100%;
+  }
+}
+
+/* Matt Splitbox 2UP End*/
+/* Clem Content Listing Page 2 fixes */
+@media only screen and (max-width: 950px) and (min-width: 577px) {
+  .content-list-col .col-sm-3 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 15px;
+  }
+}
+
+/* Clem Content Listing Page 2 fixes END */
+/* UL fix for Michelle */
+ul[xs] {
+  margin-top: 0px;
+}
+
+ul[xs] li {
+  margin-left: 18px
+}
+
+p[xs] {
+  font-size: 13px
+}
+
+/* UL fix for Michelle End */
+.tandcs-no-bullets ul {
+  list-style-type: none
+}
+
+.tandcs-no-bullets ul li {
+  list-style-type: none
+}
+
+.tandcs-no-bullets ul li span {
+  color: #c7c6c6;
+  padding-right: 5px;
+}
+
+ul.nobullets, ul.nobullets li {
+  list-style-type: none;
+}
+
+.giftcard {
+  display: flex
+}
+
+.card-image {
+  float: left;
+  height: 100%
+}
+
+.giftcard img {
+  max-width: 250px;
+  margin-right: 20px;
+  width: auto;
+  height: auto;
+}
+
+.giftcard-block-container {
+  background-color: #ebecf0;
+  border-radius: 3px;
+  padding: 24px 16px;
+  display: inline-block;
+}
+
+.giftcard-block-container ul {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px
+}
+
+.giftcard-block-container ul li {
+  margin: 0;
+  display: inline-block;
+  width: 19.6%
+}
+
+.logos-block-container {
+  background-color: #fff;
+  border-radius: 3px;
+  padding: 24px 16px;
+  display: inline-block;
+}
+
+.logos-block-container ul {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px
+}
+
+.logos-block-container ul li {
+  margin: 0 8px;
+  display: inline-block;
+}
+
+.logos-block-container ul li img {
+  margin-bottom: 0px
+}
+
+table.pnp_mobile_rates {
+  border: 1px solid #003359;
+  margin-bottom: 20px;
+}
+
+table.pnp_mobile_rates th {
+  text-align: left;
+  padding: 4px 5px;
+  line-height: 26px;
+  vertical-align: middle;
+  text-transform: none;
+}
+
+table.pnp_mobile_rates td {
+  padding: 4px 5px;
+}
+
+/*Device Table*/
+table.table_info {
+  border: 1px solid #bcbec0;
+  margin-bottom: 20px;
+  width: 720px !important;
+  font-weight: bold
+}
+
+table.table_info th {
+  text-align: left;
+  color: #ffffff;
+  padding: 4px 5px;
+  font-size: 24px;
+  line-height: 26px;
+  vertical-align: middle;
+  text-transform: none;
+  background-color: #00365d
+}
+
+table.table_info td {
+  font-size: 18px;
+  color: #003359;
+  padding: 4px 5px;
+  font-size: 24px;
+  line-height: 26px
+}
+
+/*Dotsure Table*/
+table.table_dotsure {
+  border: 3px solid #ffc550;
+  font-size: 18px;
+  line-height: 18px;
+  color: #58595b;
+  font-family: 'Open Sans', Arial !important;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: bold;
+  margin-bottom: 20px
+}
+
+tr.altrow {
+  background-color: #fbe0a8
+}
+
+td.leftcol {
+  text-align: left
+}
+
+td.borderright {
+  border-right: 3px solid #ffc550;
+}
+
+.table_dotsure td {
+  padding: 12px 10px;
+  height: 55px;
+  vertical-align: middle !important;
+  font-size: 18px;
+}
+
+.table_dotsure td span {
+  font-size: 12px;
+  margin-top: -10px
+}
+
+/*Spartacus Content Table*/
+table.table_content {
+  border: 1px solid #ccc;
+  font-size: 16px;
+  line-height: 18px;
+  color: #2B2B2B;
+  font-family: 'Open Sans', Arial !important;
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 400;
+  margin-bottom: 20px
+}
+
+.table_content tr {
+  background-color: #fff;
+}
+
+.table_content tr.altrow {
+  background-color: #F9F9F9;
+}
+
+.table_content tr.titlerow {
+  background-color: #E8F0F4;
+  font-weight: 700;
+}
+
+.table_content td.leftcol {
+  text-align: left;
+}
+
+.table_content td.borderright {
+  border-right: 1px solid #ccc;
+}
+
+.table_content td {
+  padding: 12px 10px;
+  height: 55px;
+  vertical-align: middle !important;
+  font-size: 18px;
+}
+
+.table_content td span {
+  font-size: 12px;
+  margin-top: -10px
+}
+
+/* Option Block */
+.option-block-container {
+  background-color: #fff;
+  border: 1px solid #DFDFDF;
+  border-radius: 3px;
+  padding: 24px 16px;
+}
+
+.option-block-container h2, .option-block-container h3 {
+  color: #2B2B2B;
+  ;
+}
+
+.option-block-container .option-block-item {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.option-block-container .option-block-item img {
+  max-width: 125px;
+}
+
+.option-block-container .btn {
+  margin: 0 auto
+}
+
+/* Option Block End */
+.spacer {
+  height: 40px;
+}
+
+/* Specials Mobile */
+@media (max-width: 580px) {
+  .white_box_grey_border .content {
+    max-width: 100% !important;
+    text-align: center !important;
+    padding: 0px !important
+  }
+
+  .categories .category-icon {
+    width: 32px !important;
+    margin: 0px auto !important;
+  }
+
+  /*Device Table*/
+  table.table_info {
+    width: 100% !important
+  }
+
+  table.table_info th {
+    font-size: 12px;
+    line-height: 14px
+  }
+
+  table.table_info td {
+    font-size: 12px;
+    line-height: 14px
+  }
+
+  .table_content td {
+    padding: 4px 0px;
+    font-size: 9px;
+  }
+
+  .logos-block-container ul li img {
+    margin-bottom: 15px
+  }
+
+  .giftcard-block-container ul li {
+    width: 48%
+  }
+
+  /*Dotsure Table*/
+  .table_dotsure {
+    font-size: 12px !important;
+  }
+
+  table.pnp_mobile_rates th {
+    font-size: 14px;
+    line-height: 16px
+  }
+
+  table.pnp_mobile_rates {
+    font-size: 14px;
+    line-height: 16px
+  }
+
+  .giftcard {
+    display: block
+  }
+
+  .card-image {
+    float: none !important;
+    height: auto;
+    width: 100%
+  }
+
+  .giftcard img {
+    margin: 0 30% 20px 30%;
+  }
+
+  .card-content {
+    width: 100%;
+  }
+}
+
+/* Specials Mobile End */
+/* Banner Slot B Margin TOP Start */
+cx-page-layout.ContentPage2Template .ContentSlotCLeft pnp-banner {
+  margin-top: 0px !important;
+  margin-bottom: 32px !important;
+}
+
+/* Banner Slot B Margin TOP End */
+/* PLP Price fix Start */
+.ProductDetailsPageTemplate .BodyContentSlot-RightHandSide cms-product-summary .price {
+  text-align: inherit;
+}
+
+/* PLP Price fix End */
+/* Recipes fix Start */
+.recipes>.content[_ngcontent-spartacus-app-c367] {
+  text-align: left;
+}
+}
+
+Delivery to: Add address Slots available from: As early as today Home Milk, Dairy & Eggs  Filter by  Selected filters: Milk, Dairy & Eggs Milk, Dairy & Eggs  (115) Sort by:Sort by relevance×Best Match  PnP UHT Full Cream Milk 6 x 1L R87.99  R98.99  Add to cart   PnP Full Cream Fresh Milk 2L R27.99  R34.99  Add to cart   PnP Double Cream Plain Yoghurt 500g R24.99  Add to cart   PnP Large Eggs 30 Pack R109.99  Add to cart   PnP Live Well Large All Grain Eggs 24 Pack R59.99  R86.99  Add to cart   PnP Cheddar Cheese 700g R89.99  R119.99  Add to cart   PnP Butter Spread 500g R49.99  R64.99  Add to cart   PnP Medium Fat Maas 2kg R29.99  R36.99  Add to cart   PnP Large Eggs 6 Pack R21.99  Add to cart   PnP Large Eggs 18 Pack R59.99  Add to cart   PnP Double Cream Plain Yoghurt 1kg R35.99  R39.99  Add to cart   PnP Salted Butter 500g2 For R120.00 R64.99  R74.99  Add to cart   PnP Gouda Cheese P/kg R139.99/kg  Add to cart   PnP Live Well Low Fat Long Life Milk 6 x 1L R87.99  R98.99  Add to cart   PnP Extra Large Eggs 30 Pack R105.99  Add to cart   PnP Full Cream Fresh Milk 1L R14.99  Add to cart   PnP Double Cream Strawberries & Cream Yoghurt 1kg R35.99  R42.99  Add to cart   PnP Cheddar Cheese P/kg R139.99/kg  Add to cart   PnP Ultra Pasteurised Full Cream Milk 2L2 For R60.00 (Smart Price) R34.99  Add to cart   PnP Live Well Large All Grain Eggs 18 Pack R64.99  Add to cart   PnP Full Cream Smooth Plain Yoghurt 1kg R38.99  Add to cart   PnP Live Well Free Range Large Eggs 18 Pack R79.99  Add to cart   PnP Live Well Low Fat Ultra Pasteurized Milk 2L2 For R60.00 (Smart Price) R34.99  Add to cart   PnP Live Well Low Fat Fresh Milk 2L R27.99  R34.99 Currently out of stock  PnP Low Fat Strawberry Yoghurt 500g R22.99  Add to cart   PnP Full Cream Fresh Milk 1l R19.99  Add to cart   PnP Gouda Cheese 700g R89.99  R119.99  Add to cart   PnP Double Cream Salted Caramel Flavoured Yoghurt 1kg R35.99  R42.99  Add to cart   PnP Low Fat Mixed Berry Yoghurt 1kg R36.99  Add to cart   PnP Double Cream Blueberry Flavoured Yoghurt 1kg R35.99  R42.99  Add to cart   PnP Feta Cheese With Mixed Herbs 400g R47.99  R64.99  Add to cart   PnP Live Well Free Range Large Eggs 6 Pack R26.99  Add to cart   PnP Live Well Free Range Jumbo Eggs 6 Pack R29.99  Add to cart   PnP Extra Large Eggs 6 Pack R23.99  Add to cart   PnP Sour Cream 250ml R29.99  Add to cart   PnP Full Cream Mango & Coconut Flavoured Yoghurt 1kg R38.99  Add to cart   PnP Jumbo Eggs 6 Pack R26.99  Add to cart   PnP Medium Fat Mozzarella 300g R72.99  Add to cart   PnP Yellow Cheddar Slices 150g R59.99  Add to cart   PnP Full Cream Looney Toons Apricot & Banana Yoghurt 6 x 100g R21.99  Add to cart   PnP Medium Fat Smoked Salmon Flavoured Cream Cheese 175g R47.99  Add to cart   PnP Double Cream Plain Yoghurt 6 x 100g R29.99  Add to cart   PnP Jumbo Eggs 18 Pack R74.99  Add to cart   PnP Live Well Smooth Plain Fat Free Cottage Cheese 250g R42.99  Add to cart   PnP Low Fat Smooth Plain Cottage Cheese 250g R42.99  Add to cart   PnP Live Well Low Fat Plain Yoghurt 1kg R36.99  Add to cart   PnP Cultured Buttermilk 500ml R16.99  Add to cart   PnP Plain Feta Cheese 200g R39.99  Add to cart   PnP Full Fat Chunky Plain Cottage Cheese 250g R42.99  Add to cart   PnP White Cheddar 300g R72.99  Add to cart   PnP Best for Bake Margarine Brick 500g R28.99  Add to cart   PnP Live Well Free Range Extra Large Eggs 18 Pack R84.99  Add to cart   PnP Live Well Free Range Large Canola Eggs 18 Pack R79.99  Add to cart   PnP Live Well Fat Free Plain Yoghurt 1kg R36.99  Add to cart   PnP Live Well Plain Tofu 200g R44.99  Add to cart   PnP Live Well UHT Fat Free Milk 6 x 1L R87.99  R98.99  Add to cart   PnP Low Fat Mixed Fruit Yoghurt 500ml R22.99  Add to cart   PnP Live Well Free Range Jumbo Eggs 18 Pack R82.99  Add to cart   PnP Feta Cheese with Mixed Herbs 200g R39.99  Add to cart   PnP 6 Months Mature Cheddar Cheese 300g R72.99  Add to cart   PnP Low Fat Strawberry Yoghurt 1kg R36.99  Add to cart   PnP 40% Best 4 Spread 1kg R39.99  Add to cart   PnP Live Well Low Fat Fresh Milk 1l R19.99  Add to cart   PnP Full Fat Medium Cheddar Cheese 300g R72.99  Add to cart   PnP Double Cream Strawberries & Cream Yoghurt 175g R12.99  Add to cart   PnP Full Cream Teen Titans Apricot Yoghurt 6 x 100g R21.99  Add to cart   PnP Full Fat Plain Cream Cheese 250g R86.99  Add to cart   PnP Live Well Extra Large Free Range Eggs 6 Pack R28.99  Add to cart   PnP Full Fat Smooth Plain Cottage Cheese 250g R42.99  Add to cart   PnP Low Fat Spring Onion & Chives Cream Cheese 175g R47.99  Add to cart   PnP Low Fat Mixed Berry Yoghurt 175g R9.99  Add to cart   PnP Double Cream Lemon Cheesecake Flavoured Yoghurt 1kg R35.99  R42.99  Add to cart  «
+ 1
+ 2
+ »
+ Help & Contact  Send us an email  Send us a WhatsApp  Call Customer Care  Call 0860 30 30 30  International Customers  Call +27 21 003 1600  Company  Careers  About Pick n Pay  People & Planet  Money & Mobile  Smart Shopper  Pick n Pay Franchise  Services & Websites  PnP Home  PnP Clothing  Boxer Stores  Investor Relations  PnP Store Account  Become A Supplier  Useful Information  Scams  Privacy Portal  Terms and Conditions  Refunds and Returns  Customer Communication  Consumer Protection Act  Copyright - Intellectual Property  FAQs  Store Locator  Click & Collect  Apps & News  Get the asap! App  Fresh Crew  Facebook  Twitter  Instagram  YouTube Copyright © 2025 Pick n Pay All Rights Reserved. We use cookies to improve your experience and personalise content. By making use of this website, you confirm your acceptance of our Privacy Statement and Cookies Policy, alternatively please manage your preferences via your browser settings.CloseAccept
+Please enable JavaScript to continue using this application.
+
+
+
+
+
+
+!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","1841796636109168");fbq("track","PageView");
+
+ <img height="1" width="1" src="https://www.facebook.com/tr?id=1841796636109168&amp;ev=PageView
+&amp;noscript=1">
+
+
+
+!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie holdConsent revokeConsent grantConsent".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d<a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c<a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=
+function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("CPUJGPBC77UEB9QOERLG");a.page()}(window,document,"ttq");
+
+!function(b,e,f,g,a,c,d){b.esk||(a=b.esk=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b.___esk||(b.___esk=a),a.push=a,a.loaded=!0,a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://dsp-media.eskimi.com/assets/js/e/gtr.min.js?_\x3d0.0.0.5");esk("init","31301");
+
+
+{"result_id":"f732216c-15fd-4205-aecb-e7737f72b3c4","request":{"section":"Products","filter_match_types":{"group_id":"any","availability":"any"},"searchandized_items":{},"sort_by":"relevance","filters":{"group_id":["milk-dairy-and-eggs-423144840"],"availability":["pnp-WC21-availability"]},"num_results_per_page":72,"fmt_options":{"groups_start":"current","show_hidden_fields":false,"show_hidden_facets":false,"groups_max_depth":100,"show_protected_facets":false},"collection_id":"proudly-pick-n-pay","features":{"manual_searchandizing":true,"use_enriched_attributes_as_fuzzy_searchable":false,"disable_test_only_global_rules_browse":false,"custom_autosuggest_ui":false,"auto_generated_refined_query_rules":true,"use_reranker_service_for_all":false,"use_reranker_service_for_browse":true,"use_cognitive_embeddings":true,"personalization":true,"use_reranker_service_for_search":true,"filter_items":true,"a_a_test":false,"disable_test_only_global_rules_search":false,"query_items":true},"feature_variants":{"auto_generated_refined_query_rules":"default_rules","use_reranker_service_for_browse":"browse_reranker_all_bl","use_cognitive_embeddings":"alt_miner_t10_ot_nq","personalization":"default_personalization","use_reranker_service_for_search":"search_reranker_hyperparams","filter_items":"filter_items_w_atcs_and_purchases","query_items":"query_items_ctr_and_l2r"},"term":"","page":1,"sort_order":"descending","us":["pnp-spa"]}}
